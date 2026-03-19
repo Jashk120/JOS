@@ -1,4 +1,4 @@
-# myOS
+# JOS
 
 A bare-metal x86 kernel written from scratch in C and x86 Assembly, running on QEMU. Built to understand how operating systems actually work at the hardware level — no abstractions, no OS beneath you.
 
